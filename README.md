@@ -1,10 +1,26 @@
-# Inscribed trefoils in nontrivial tame knots
+# The tame intrexagon theorem and three corollaries
 
-**Every nontrivial tame knot in Euclidean three-space contains six points in cyclic order whose consecutive straight chords form an embedded trefoil of either handedness.**
+## Main theorem — inscribed trefoils in tame knots
 
-This is a source package prepared for Palomar. The main theorem concerns the original continuous embedding. It does not require an analytic or differentiable parametrization. Three further result families are included: strict Fáry–Milnor total curvature, a segment in the second hull with an explicit contact convention, and a plane with six separated contacts.
+> **Every nontrivial tame knot in Euclidean three-space contains six points, in cyclic order along the knot, whose consecutive straight chords form an embedded trefoil of either handedness.**
 
-Read [MATHEMATICS.md](MATHEMATICS.md) for the mathematical statements and their exact scope. The existing manuscript is included as [paper/Tame_Intrexagon.pdf](paper/Tame_Intrexagon.pdf), with its LaTeX source. That manuscript is carried over unchanged; this packaging work is not a new independent review of its argument.
+This is the principal theorem proved in this Lean development. The six vertices lie on the original knot, and the edges are straight segments joining them, including the closing edge. The theorem applies to continuous tame embeddings; no differentiability or analyticity assumption is imposed.
+
+**Main Lean theorem:** [`PalomarTame.tame_intrexagon_complete`](Solution.lean#L162). Its proof applies the underlying theorem in [FinishPlane.lean](FinishPlane.lean). [MATHEMATICS.md](MATHEMATICS.md#the-main-theorem) gives the precise mathematical statement and definitions.
+
+## Three corollaries of the main theorem
+
+Each corollary concerns a nontrivial tame knot.
+
+| Corollary | Conclusion proved |
+|---|---|
+| **Fáry–Milnor** | Total curvature is strictly greater than **4π**, with total curvature defined as the supremum over inscribed polygons. |
+| **Second hull** | The second hull contains a **nondegenerate closed line segment**, using the plane-contact convention stated in the formalization. |
+| **Milnor six-contact result** | Some plane meets **six cyclically separated arcs**, separated by off-plane samples; in particular, it contains six distinct points of the knot. |
+
+These are the three consequences accompanying the main theorem. The eight declarations listed below give expanded statements and explicit consequences of these four results. The primary theorem is the one displayed above.
+
+For the full scope of each corollary, see [MATHEMATICS.md](MATHEMATICS.md). The existing manuscript is included as [paper/Tame_Intrexagon.pdf](paper/Tame_Intrexagon.pdf), with its LaTeX source. That manuscript is carried over unchanged; this packaging work is not a new independent review of its argument.
 
 ## Read the statement before the proof
 
