@@ -65,6 +65,11 @@ require(cfg.get('definition_names',[])==[],'Unexpected definition holes')
 require(set(cfg['permitted_axioms'])=={'propext','Quot.sound','Classical.choice'},'Unexpected axiom policy')
 require(admissions=={'Challenge.lean':8},f'Unexpected admissions inventory: {admissions}')
 lake=tomllib.loads((root/'lakefile.toml').read_text())
+backward=lake.get('leanOptions',{}).get('backward',{})
+require(backward.get('isDefEq',{}).get('respectTransparency') is False,
+        'Lake transparency option must use an unquoted dotted TOML key')
+require(backward.get('defeqAttrib',{}).get('useBackward') is True,
+        'Lake backward-defeq option must use an unquoted dotted TOML key')
 manifest=json.loads((root/'lake-manifest.json').read_text())
 pin='fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
 require(lake['require'][0]['rev']==pin,'Mathlib Lakefile pin changed')

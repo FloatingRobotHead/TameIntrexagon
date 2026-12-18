@@ -1,5 +1,21 @@
 # Package validation
 
+## Public protected-build follow-up — 17 December 2026
+
+The first full Palomar reusable-workflow run on the public repository passed
+source preparation and failed at the Solution build because two quoted dotted
+keys in `lakefile.toml` became single-component Lean option names. The options
+now use unquoted dotted TOML keys, matching the hierarchical names passed by
+the earlier custom build driver. A static check guards this configuration.
+The Lean proof sources and theorem statements are unchanged by this fix.
+
+Run: https://github.com/FloatingRobotHead/TameIntrexagon/actions/runs/50199928448
+
+The checks below are the historical package checks. For the protected-build
+result at a published commit, consult that commit's Palomar mechanical
+preflight run and its mechanical report. This note does not assert that a
+later protected run has passed.
+
 Prepared 16 December 2026. This record concerns this source package, not an
 earlier archive and not a Palomar registration.
 

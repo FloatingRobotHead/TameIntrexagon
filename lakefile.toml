@@ -3,8 +3,8 @@ version = "0.1.0"
 defaultTargets = ["TameProof", "Challenge", "Solution"]
 
 [leanOptions]
-"backward.isDefEq.respectTransparency" = false
-"backward.defeqAttrib.useBackward" = true
+backward.isDefEq.respectTransparency = false
+backward.defeqAttrib.useBackward = true
 
 [[require]]
 name = "mathlib"
