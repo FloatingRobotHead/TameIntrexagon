@@ -1,0 +1,4 @@
+Tame/SupportColumns.lean:52:25: warning: `Set.mem_setOf` has been deprecated: Use `Set.mem_ofPred` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲

@@ -1,0 +1,12 @@
+PLGlue.lean:52:39: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PLGlue.lean:85:43: warning: `Set.mem_setOf` has been deprecated: Use `Set.mem_ofPred` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲
+PLGlue.lean:123:25: warning: `Set.union_diff_distrib` has been deprecated: Use `Set.union_sdiff_distrib` instead
+
+Hint: Replace the deprecated name:
+  union_s̲diff_distrib

@@ -1,0 +1,8 @@
+'PalomarTame.tame_intrexagon_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.tame_intrexagon_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.Curvature.fary_milnor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.ClassicalKnots.second_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.ClassicalKnots.second_hull_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.ClassicalKnots.second_hull_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.ClassicalKnots.milnor_six_intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarTame.ClassicalKnots.six_distinct_coplanar_points' depends on axioms: [propext, Classical.choice, Quot.sound]

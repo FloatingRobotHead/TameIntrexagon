@@ -1,0 +1,1 @@
+'Tame.Curvature.fary_milnor' depends on axioms: [propext, Classical.choice, Quot.sound]

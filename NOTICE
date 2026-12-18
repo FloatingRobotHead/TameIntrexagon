@@ -1,0 +1,16 @@
+This package includes the existing tame intrexagon and classical-corollary
+formalizations developed with substantial AI assistance under Gabriel Aiden's
+direction. The statement adapter and submission documentation were prepared
+with OpenAI Codex on 16 December 2026.
+
+Complement.lean retains this source attribution from the supplied release:
+"Adapted to Lean 4.28 by extracting the knot-complement argument from
+Tomás Correia, Toolbloxindex/solved-problems, v0.0.202612030029,
+results/mo-202487/proof.lean (Apache-2.0). Changed imports, definitions and proofs."
+
+The current package uses Lean 4.36.0. The inherited source had already undergone
+that version conversion. The source-format changes made for this package are
+listed in provenance/module-migration.json. Existing notices are preserved.
+
+Lean, Mathlib, and their dependencies retain their own authorship and licenses.
+The cited mathematical literature is not relicensed by this package.

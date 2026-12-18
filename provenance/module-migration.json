@@ -1,0 +1,3442 @@
+[
+  {
+    "file": "CylinderCollar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderOpenCollar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderPeriodDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderStrip.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderPeriodic.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderGluing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderOverlap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderInterleave.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Statement.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Stability.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Affine.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AmbientTransfer.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AuxAmbientRegular.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderCoordinates.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderScale.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderDeck.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderNormalize.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderSlab.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderIsotopy.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderGerm.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundTransferInfinity.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Ray.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/KnotRay.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/RayEnd.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Separator.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Annulus.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Incompressible.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/BoxRay.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Cubical.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/GridFace.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/GridSum.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/GridDegree.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/CubeMesh.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SeamCube.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/BoxColor.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/BoxSeparator.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/BoxHits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/LineFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StraightRecord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ChordGap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Model.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Lift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Cyclic.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Realization.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Assembly.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Exchange.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Four.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ImageSpan.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Departure.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/FlatLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StraightFixed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Slide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/TripleLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StraightSeparation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SplitLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/BoxGaps.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Embedded.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Reference.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Chamber.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Reduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/FrameMap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ChangedRay.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ContinuousChange.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ColorPair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardBraidView.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusHeights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusProfiles.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusLiftedProfile.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/TorusBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusPhase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusTarget.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusCrossings.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusMatching.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusAngles.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusSourceAngles.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusAlignment.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/TorusLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusTrace.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusRadial.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusRadialMarks.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusProfileExtension.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusGaugeOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusRadialMatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusSheetMatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusCrossingOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/StandardTorusIdentification.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ConnectStandard.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Identified.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SupportPlanes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SupportRecord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/RecordCases.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SignedSlide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SupportColumns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/PlaneList.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/FrameImage.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SixTimes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/LongSeparate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/UniformChange.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/RemoveCutoffs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/CompactSplit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SeparateSplit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SmallModel.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignedWindingOne.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignedRayGrid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RayEscapes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ChartDegree.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RayExterior.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RayBridge.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Glue.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/OrderedFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Continuation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SmallFibers.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/AvoidLevels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/LineAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/LineList.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Alternating.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Displacement.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ActiveImage.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ThinFrames.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Obstruction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/LineAndPlane.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "KernelData.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/Continuum.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullTuples.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AlternatingOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullProjection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridSupport.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullSupport.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridSlices.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridKernel.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LinePieces.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ExactPieces.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePieces.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MovingFibers.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridRectangle.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AlternatingArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullSurround.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CurvatureSign.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CurvedTime.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Osculating.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearDefs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullCover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AuxAmbientSlices.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearPlanePieces.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FrameAlternatives.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearKey.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearBad.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearMany.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeShear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubePiece.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeThin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeParam.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeGlue.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TubeRules.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tube.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/SixCompact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ContinuumResult.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "WindingTransfer.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ForcedPlane.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SmoothPart.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RankFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Nominal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproxPath.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SquareCrossing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AffineAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FamilyAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathRelation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitDefs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MissActive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitSelection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitCover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SparsePlane.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LevelSelection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneUnique.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "BasePlane.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClosedTests.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClosedFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CompactPlanes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneFour.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FixedBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Prepared.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneSpan.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Alternatives.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "DenseSmooth.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundV.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StraightParts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinitePath.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AcrossPlanes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LineCollapse.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConnectedLevels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathTests.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrientedCubical.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrientedSum.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrientedDegree.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ManySeparator.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ManyHits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathRays.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TestContinuum.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Reach.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SquarePin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LinkedTests.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TameProgress.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "InitialSlope.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairedBrackets.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathComponents.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CutCenters.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SelectCenter.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TransverseFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ProjectedPath.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GenericA.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CentralBrackets.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TransverseChord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "WedgeChord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TiltChord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrderedBrackets.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrderedHex.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TriangleFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TriangleWeights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/ColumnCriterion.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/TriangleTest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ResolveCrossing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TrianglePierce.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcTriangle.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SeparatedBands.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "BandsToArcs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OpenPairsResolved.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ContinuousReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatListed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ThinRemainder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridFrames.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SingleCuts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "VertexHalf.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TwoActive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridChoice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridPath.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridVisit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OneComponent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiniteComponents.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClosedHits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GlobalVisit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Retrim.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "WideReach.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AllTransfer.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CollapseGap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneSide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OneActive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TwoSides.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Straddling.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TestSequence.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PinData.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PhysicalKey.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AllCuts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AllGrid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Coalescent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GlobalPin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JoinGaps.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShortArcs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TwoIntervals.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "BoundaryLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "IntervalSquares.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LargeSections.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnchorLabels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "IntervalReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundTransferLattice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSpacing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrictSplit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignedCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeActive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeTest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeResponse.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConePath.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeChart.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Shape.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapePair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathFields.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeCross.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeAdjusted.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeCertificate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeAdjustedFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualAdjustedSpacing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeRetrim.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiniteErrors.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JointGrid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeFormula.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeColumns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PhysicalLabels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConePlanes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ComponentChoice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeExtension.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeGlobal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeFields.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeCompact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "UniversalCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JointData.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PatchCharts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeBlend.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapePatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeSquare.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeSeries.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeAdjustedSeries.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeAdjustedLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeTags.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierCore.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrier.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeSection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConePathLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PathPick.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JointReach.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeReach.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JointPin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReorientCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PinnedCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeArray.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TripleArray.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EndTimes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EndGaps.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ForcedSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeEndpoints.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ScaleArray.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeBoundary.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RowData.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RowBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearMargin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LineFreedom.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Lateral.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Rescale.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FreeTriple.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmEndDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmEndBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchor.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongPatchDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongChartsDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongSeries.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchorCover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchorArcs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchorUniform.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongCombine.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchorPatchDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongAnchorPatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongDisjoint.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongGrid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongGridSafe.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierPick.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongRetag.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierForce.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ShapeAdjustedPick.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongReachDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongReachGlue.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongReachOrd.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierJoint.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongBarrierTargets.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongTransfer.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongGridVisit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongUnremoved.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleAlgebra.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleSample.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleUniform.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleLimits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleFit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleArea.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleSlopes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleStraight.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleExtract.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleAxes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleLabels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ScalePairs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RatioSlice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepScalePairs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepScaleLimits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleRow.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepDistanceBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleRaw.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleCoordinates.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleCases.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArrayEnds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThreshold.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepWindow.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmEndSign.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmEnds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmUnique.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmEndInside.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmBoundary.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedConflict.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedArm.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedGap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerNeighborhood.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignSlot.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReadSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedDirected.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Tame/FiveContacts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerPerturb.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerContact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerBalance.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRates.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerIncrements.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerPair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateralAccess.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateralChoice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateralSpan.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRecover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerOpen.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerAffine.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonWeights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonModel.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanarPentagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonLate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PentagonTests.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LineJoinAccess.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqSpan.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LineJoin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StartMarker.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PictureEquations.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqStation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiveSample.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateMarkerClock.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerIntervals.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MovingMarkerOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MovingMarkerScale.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MovingMarkerPin.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MovingMarker.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateMarker.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateArm.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqAxis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AxisSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqRequest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AxisRequest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AxisCluster.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignTable.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerSplitOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerZero.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerEndpoint.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignExclude.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignAxis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignedSamples.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinalSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignMixed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SignMixedPartner.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedContacts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateMixed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FixedArmDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FixedArmShift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SubLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SubCluster.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PicEqTail.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateRecord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateRecords.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedRequest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RecordRecovery.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LateFields.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitTargets.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmContinuum.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FixedArm.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArmRequests.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitUnavoidable.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Seamed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitField.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitComponent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ForcedArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ExactComponent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PersistentArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdArm.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepConeDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSpliceDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRestrict.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepDistanceSample.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepDistance.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFiber.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdRear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRearGrowth.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdTopology.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepCrossing.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepBehind.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdGap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRearDiagonal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SliceFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedSlice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SliceCoordinates.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SliceMarker.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepMixedCross.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedBracket.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepBracket.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepPentagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepNoCross.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSolo.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepAlternating.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepConePair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepConeSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRequest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdFields.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepContradiction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSequence.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFixedSlice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepLimitCross.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepBehindAxis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepLimitBehind.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepThresholdCoherent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepLiftFive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFixedForbidden.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepLimitOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFlatAnchor.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFlatSample.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFlatAll.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepTripleFinal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CompactScalePairs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReciprocalArray.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepReciprocal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepStraightSlice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepStraightCross.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepStraightRecords.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRemaining.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcSample.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcLate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CutLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AxisContact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "DeviationSlice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MixedMarker.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairedExit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTail.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTailGap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTailOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproachOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproachEarly.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproachPairOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproachUsable.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "NegativeStation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcShrink.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JAxis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JSlopes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JExit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTailFinish.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTailFinal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairTailSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitBoundary.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitAxis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepEndpointList.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitSides.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitAvoid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitGeometry.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CollinearExit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CollinearLine.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitBracket.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FlatLimitFinal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ApproachDeviation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JUnlocked.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "WeakJoined.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "NonPlanar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RegularRelative.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RegularGrid.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RegularChords.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GridLip.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RegularLinear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CurveInterpolation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RegularPolygon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnalyticIntrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcContacts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcAxes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcOff.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcSpan.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcWeights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcTriangleWeights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MoveTip.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcRealize.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcReplacement.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcRatio.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcAsymptotic.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcMoving.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FarRatio.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanarReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterTimes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterStrict.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterIndices.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterArms.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterFlatEnds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterTable.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClusterCanonical.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Controlled.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CoincidentSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CoincidentLocal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionInterior.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionCoord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionSide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionSeparate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArrayLimits.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArrayRays.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArrayContact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SecantCriterion.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JointIntrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonLabels.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConnectedFinite.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonParts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonPair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionFive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SectionPigeon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonIntrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonKnot.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Intrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SupportingPlanes.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ThirdSection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitKeys.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HitLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PersistentLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PinnedSecant.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LeftSecant.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JoinedReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSeamCurve.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepRawPair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepCrossFamily.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSeam.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepSplice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepFive.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepOuterExtract.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepOuter.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepPentasecant.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepCommon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepCriterion.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SweepReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "JDistinct.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PositiveBase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonSigns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonRecord.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CanonicalSection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonData.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcOrder.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonFar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectSparse.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectCone.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonAdmission.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RestrictPair.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonRestriction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcMarked.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatio.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatioLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatioLine.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatioModel.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatioCluster.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MarkerRatioRecover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonFarRear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonNarrowRear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonFarFixed.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonFarReady.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonNarrow.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcSequence.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcRay.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcRear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonFarArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcLimit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundTransferCongruence.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonLoop.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundTransferReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CommonReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcRelift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcSide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcRecovered.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcSegmentLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcAxesExist.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ArcNarrow.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RearStation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FullArcFinish.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ExitOscillation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OpposingFinish.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongChoice.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectFrame.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectMix.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperOriginal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectLocal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectBound.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualSignsSparse.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualSignsNear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualSignsCompact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongField.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongFieldBasic.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrongFieldMix.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualSignsFinish.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualClip.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ReflectHeight.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperArc.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperCuts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperWindow.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperSides.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperHeight.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaper.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualTaperCap.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "EqualSignsPatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GeometryIntrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "IntrexagonTransfer.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairSpace.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairShear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairGraph.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairPhase.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairRotation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairScale.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairStraight.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairCoordinates.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PairLoop.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneLoop.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ProjectionCells.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GraphUniform.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ProjectionSeparation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiberGraph.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiberGate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FiberMotion.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CellSwitch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "GraphStraighten.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LocalCharts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ProjectedChart.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LocallyProjectedIntrexagon.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "RoundTriangle.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "IntrexagonExact.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderEndpoint.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderShell.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneRadial.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderBasis.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusPolar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusDependent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PushOpen.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePush.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneApprox.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePerturb.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePerturbApprox.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneFiniteApprox.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneFactor.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneDependent.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SeparatorLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SeparatorFrontier.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneObserver.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneNonlift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneLift.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneTransport.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneMinimal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneSeparator.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SeparatorCount.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneGeneric.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneSphereSeparator.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePole.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneAmbient.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneStereographic.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneSphereChart.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneBasisReduction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderStep.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusBlock.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderPolarDef.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderPolar.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderRadius.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusShell.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderLocal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "LocalReal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderSide.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CylinderTubePatch.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneBlock.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusNest.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AnnulusStep.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneBounds.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneInv.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneInvSides.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneCell.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneGridBound.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneHull.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneTiling.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneGridCover.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneGridFill.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneColumns.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneCellTree.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneBridge.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneLeaf.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneContract.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlanePrune.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneEngulf.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneCompress.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneRadius.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneDisk.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneInner.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneOuter.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinishCompress.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinishRadial.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneBounded.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinishInitial.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FinishPlane.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "AngleChain.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Frames.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrderEnvelope.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "MonoMotion.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Complement.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StrictAngle.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Cuts.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "OrderExtension.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "TorusObstruction.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Signs.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Ear.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Move.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Heights.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Removal.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Limit.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Alternation.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "CutGeometry.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Minors.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "Arbitrary.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HexAngles.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeAngles.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "DirectHull.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FaryMilnor.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ClassicKnots.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PolygonHull.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "FaryProjection.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "KnotComplement.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HeightCorollaries.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "HullComponents.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "ConeCertificate.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "PlaneCorollaries.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SixPoints.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "BridgeBound.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "SixGeneric.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "BridgeIndex.lean",
+    "change": "module header; public imports; exposed public section"
+  },
+  {
+    "file": "StickBound.lean",
+    "change": "module header; public imports; exposed public section"
+  }
+]

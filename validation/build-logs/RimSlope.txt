@@ -1,0 +1,4 @@
+RimSlope.lean:25:13: warning: `Set.mem_setOf` has been deprecated: Use `Set.mem_ofPred` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲

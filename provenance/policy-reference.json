@@ -1,0 +1,7 @@
+{
+  "consulted_on": "2026-12-16",
+  "policy_url": "https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md",
+  "policy_sha256": "652aac173a79da419cfd23d3539e364965099d410a7a55f53a104537694fc77a",
+  "minimum_toolchain": "v4.35.0-rc2",
+  "submitted_toolchain": "v4.36.0"
+}

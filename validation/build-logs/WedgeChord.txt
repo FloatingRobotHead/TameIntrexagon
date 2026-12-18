@@ -1,0 +1,3 @@
+WedgeChord.lean:48:6: warning: Unused tactic linter: `change a * (x z - r) + b * (y z - k * x z) < 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

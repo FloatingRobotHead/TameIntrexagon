@@ -1,0 +1,25 @@
+HexAngles.lean:100:31: warning: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.zero_eta, Fin.succ_zero_eq_one, Finset.univ_eq_empty, Finset.sum_empty,
+    add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HexAngles.lean:100:44: warning: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.val_zero, Fin.succ_zero_eq_one, Finset.univ_eq_empty, Finset.sum_empty,
+    add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HexAngles.lean:61:13: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HexAngles.lean:68:17: warning: Unused tactic linter: `rw [ex]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HexAngles.lean:79:13: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

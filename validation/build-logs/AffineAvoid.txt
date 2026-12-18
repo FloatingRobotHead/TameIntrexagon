@@ -1,0 +1,3 @@
+AffineAvoid.lean:30:43: warning: `AffineMap.linearMap_vsub` has been deprecated: Use `AffineMap.linear_apply_vsub` instead
+AffineAvoid.lean:31:43: warning: `AffineMap.linearMap_vsub` has been deprecated: Use `AffineMap.linear_apply_vsub` instead
+AffineAvoid.lean:118:43: warning: `AffineMap.linearMap_vsub` has been deprecated: Use `AffineMap.linear_apply_vsub` instead

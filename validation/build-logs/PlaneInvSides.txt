@@ -1,0 +1,12 @@
+PlaneInvSides.lean:131:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PlaneInvSides.lean:135:63: warning: `Set.range_restrict` has been deprecated: Use `Set.range_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  r̵a̵n̵g̵e̵_̵r̵e̵s̵t̵r̵i̵c̵t̵r̲a̲n̲g̲e̲_̲d̲o̲m̲R̲e̲s̲t̲r̲i̲c̲t̲

@@ -1,0 +1,4 @@
+PushOpen.lean:72:64: warning: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm

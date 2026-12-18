@@ -1,0 +1,8 @@
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:154:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:165:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:183:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:195:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:207:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:219:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:234:8: warning: declaration uses `sorry`
+/workspace/scratch/4887e66034db/palomar/Tame_Intrexagon_Palomar/.lake/palomar-check/objects/Negative.lean:249:8: warning: declaration uses `sorry`

@@ -1,0 +1,121 @@
+'Tame.Winding.common_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Winding.total_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Winding.Strip.labels_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Winding.Strip.total_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Winding.Strip.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Signed.local_zero' depends on axioms: [propext, Quot.sound]
+'Tame.Signed.degree4' depends on axioms: [propext, Quot.sound]
+'Tame.Signed.grid_contradiction' depends on axioms: [propext, Quot.sound]
+'Tame.Signed.Mesh.no_labels' depends on axioms: [propext, Quot.sound]
+'Tame.Signed.Mesh.total_winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tame.Signed.Mesh.total_winding_one.{u_1} {A : Type u_1} {S : Tame.Winding.Strip A} (M : Tame.Signed.Mesh S) :
+  ∃ l, (∀ (z : A × Int), z ∈ l → z.snd ≠ 0 ∧ S.J z.fst (S.shift z.snd z.fst)) ∧ (List.map Prod.snd l).sum = 1
+structure Tame.Signed.Mesh.{u_1} {A : Type u_1} (S : Tame.Winding.Strip A) : Type u_1
+number of parameters: 2
+fields:
+  Tame.Signed.Mesh.n : Nat
+  Tame.Signed.Mesh.point : Tame.Signed.Pt → A
+  Tame.Signed.Mesh.b : Tame.Signed.Field
+  Tame.Signed.Mesh.c : Tame.Signed.Field
+  Tame.Signed.Mesh.e : Tame.Signed.Field
+  Tame.Signed.Mesh.walls : Tame.Signed.Walls self.n self.b self.c self.e
+  Tame.Signed.Mesh.periodic : ∀ (y z w : Nat),
+      self.point (self.n, y, z, w) = S.shift 1 (self.point (0, y, z, w)) ∧
+        self.b (self.n, y, z, w) = self.b (0, y, z, w) ∧
+          self.c (self.n, y, z, w) = self.c (0, y, z, w) ∧ self.e (self.n, y, z, w) = self.e (0, y, z, w)
+  Tame.Signed.Mesh.localCell : ∀ (p : Tame.Signed.Pt),
+      Tame.Signed.InteriorCell self.n p →
+        (∀ (q : Tame.Signed.Pt), Tame.Signed.Cell p q → S.J (self.point q) (self.point p)) ∨
+          Tame.Signed.Flat self.b p ∨ Tame.Signed.Flat self.c p ∨ Tame.Signed.Flat self.e p
+constructor:
+  Tame.Signed.Mesh.mk.{u_1} {A : Type u_1} {S : Tame.Winding.Strip A} (n : Nat) (point : Tame.Signed.Pt → A)
+    (b c e : Tame.Signed.Field) (walls : Tame.Signed.Walls n b c e)
+    (periodic :
+      ∀ (y z w : Nat),
+        point (n, y, z, w) = S.shift 1 (point (0, y, z, w)) ∧
+          b (n, y, z, w) = b (0, y, z, w) ∧ c (n, y, z, w) = c (0, y, z, w) ∧ e (n, y, z, w) = e (0, y, z, w))
+    (localCell :
+      ∀ (p : Tame.Signed.Pt),
+        Tame.Signed.InteriorCell n p →
+          (∀ (q : Tame.Signed.Pt), Tame.Signed.Cell p q → S.J (point q) (point p)) ∨
+            Tame.Signed.Flat b p ∨ Tame.Signed.Flat c p ∨ Tame.Signed.Flat e p) :
+    Tame.Signed.Mesh S
+structure Tame.Winding.Strip.{u_1} (X : Type u_1) : Type u_1
+number of parameters: 1
+fields:
+  Tame.Winding.Strip.shift : Int → X → X
+  Tame.Winding.Strip.id : ∀ (p : X), self.shift 0 p = p
+  Tame.Winding.Strip.add : ∀ (i j : Int) (p : X), self.shift i (self.shift j p) = self.shift (j + i) p
+  Tame.Winding.Strip.J : X → X → Prop
+  Tame.Winding.Strip.refl : ∀ (x : X), self.J x x
+  Tame.Winding.Strip.symm : ∀ {x y : X}, self.J x y → self.J y x
+  Tame.Winding.Strip.trans : ∀ {x y z : X}, self.J x y → self.J y z → self.J x z
+  Tame.Winding.Strip.move : ∀ (i : Int) {x y : X}, self.J x y → self.J (self.shift i x) (self.shift i y)
+constructor:
+  Tame.Winding.Strip.mk.{u_1} {X : Type u_1} (shift : Int → X → X) (id : ∀ (p : X), shift 0 p = p)
+    (add : ∀ (i j : Int) (p : X), shift i (shift j p) = shift (j + i) p) (J : X → X → Prop) (refl : ∀ (x : X), J x x)
+    (symm : ∀ {x y : X}, J x y → J y x) (trans : ∀ {x y z : X}, J x y → J y z → J x z)
+    (move : ∀ (i : Int) {x y : X}, J x y → J (shift i x) (shift i y)) : Tame.Winding.Strip X
+'Tame.Signed.Coloring.winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Signed.Coloring.Realization.joined_winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tame.Signed.Coloring.Realization.total_of_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tame.Signed.Coloring.winding_one (C : Tame.Signed.Coloring) :
+  ∃ l,
+    (∀ (z : Tame.Signed.Pt × Int), z ∈ l → z.snd ≠ 0 ∧ C.Walk (z.fst, 0) (z.fst, z.snd)) ∧ (List.map Prod.snd l).sum = 1
+Tame.Signed.Coloring.Realization.joined_winding_one.{u_1} {C : Tame.Signed.Coloring} {A : Type u_1} {J : A → A → Prop}
+  (R : C.Realization A J) :
+  ∃ l,
+    (∀ (z : Tame.Signed.Pt × Int), z ∈ l → z.snd ≠ 0 ∧ J (R.point z.fst 0) (R.point z.fst z.snd)) ∧
+      (List.map Prod.snd l).sum = 1
+Tame.Signed.Coloring.Realization.total_of_joined.{u_1} {C : Tame.Signed.Coloring} {A : Type u_1} {J : A → A → Prop}
+  (R : C.Realization A J) {P : Int → Prop}
+  (escape : ∀ (p : Tame.Signed.Pt) (n : Int), n ≠ 0 → J (R.point p 0) (R.point p n) → P n) : Tame.Winding.Total P 1
+structure Tame.Signed.Coloring : Type
+number of parameters: 0
+fields:
+  Tame.Signed.Coloring.n : Nat
+  Tame.Signed.Coloring.b : Tame.Signed.Field
+  Tame.Signed.Coloring.c : Tame.Signed.Field
+  Tame.Signed.Coloring.e : Tame.Signed.Field
+  Tame.Signed.Coloring.walls : Tame.Signed.Walls self.n self.b self.c self.e
+  Tame.Signed.Coloring.periodic : ∀ (y z w : Nat),
+      self.b (self.n, y, z, w) = self.b (0, y, z, w) ∧
+        self.c (self.n, y, z, w) = self.c (0, y, z, w) ∧ self.e (self.n, y, z, w) = self.e (0, y, z, w)
+constructor:
+  Tame.Signed.Coloring.mk (n : Nat) (b c e : Tame.Signed.Field) (walls : Tame.Signed.Walls n b c e)
+    (periodic :
+      ∀ (y z w : Nat),
+        b (n, y, z, w) = b (0, y, z, w) ∧ c (n, y, z, w) = c (0, y, z, w) ∧ e (n, y, z, w) = e (0, y, z, w)) :
+    Tame.Signed.Coloring
+inductive Tame.Signed.Coloring.Walk : Tame.Signed.Coloring →
+  Tame.Signed.Coloring.Node → Tame.Signed.Coloring.Node → Prop
+number of parameters: 1
+constructors:
+Tame.Signed.Coloring.Walk.stay : ∀ {C : Tame.Signed.Coloring} (x : Tame.Signed.Coloring.Node), C.Walk x x
+Tame.Signed.Coloring.Walk.cell : ∀ {C : Tame.Signed.Coloring} (p q : Tame.Signed.Pt) (k : Int),
+  C.active p → Tame.Signed.Cell p q → C.Walk (p, k) (q, k)
+Tame.Signed.Coloring.Walk.seam : ∀ {C : Tame.Signed.Coloring} (y z w : Nat) (k : Int),
+  y ≤ C.n ∧ z ≤ C.n ∧ w ≤ C.n → C.Walk ((C.n, y, z, w), k) ((0, y, z, w), k + 1)
+Tame.Signed.Coloring.Walk.back : ∀ {C : Tame.Signed.Coloring} {x y : Tame.Signed.Coloring.Node}, C.Walk x y → C.Walk y x
+Tame.Signed.Coloring.Walk.join : ∀ {C : Tame.Signed.Coloring} {x y z : Tame.Signed.Coloring.Node},
+  C.Walk x y → C.Walk y z → C.Walk x z
+structure Tame.Signed.Coloring.Realization.{u_1} (C : Tame.Signed.Coloring) (A : Type u_1) (J : A → A → Prop) : Type u_1
+number of parameters: 3
+fields:
+  Tame.Signed.Coloring.Realization.point : Tame.Signed.Pt → Int → A
+  Tame.Signed.Coloring.Realization.free : ∀ (p : Tame.Signed.Pt) (m : Int), m ≠ 0 → self.point p 0 ≠ self.point p m
+  Tame.Signed.Coloring.Realization.seam : ∀ (y z w : Nat) (k : Int),
+      y ≤ C.n ∧ z ≤ C.n ∧ w ≤ C.n → self.point (C.n, y, z, w) k = self.point (0, y, z, w) (k + 1)
+  Tame.Signed.Coloring.Realization.localJoin : ∀ (p q : Tame.Signed.Pt) (k : Int),
+      C.active p → Tame.Signed.Cell p q → J (self.point p k) (self.point q k)
+  Tame.Signed.Coloring.Realization.symm : ∀ {a b : A}, J a b → J b a
+  Tame.Signed.Coloring.Realization.trans : ∀ {a b c : A}, J a b → J b c → J a c
+constructor:
+  Tame.Signed.Coloring.Realization.mk.{u_1} {C : Tame.Signed.Coloring} {A : Type u_1} {J : A → A → Prop}
+    (point : Tame.Signed.Pt → Int → A) (free : ∀ (p : Tame.Signed.Pt) (m : Int), m ≠ 0 → point p 0 ≠ point p m)
+    (seam :
+      ∀ (y z w : Nat) (k : Int), y ≤ C.n ∧ z ≤ C.n ∧ w ≤ C.n → point (C.n, y, z, w) k = point (0, y, z, w) (k + 1))
+    (localJoin : ∀ (p q : Tame.Signed.Pt) (k : Int), C.active p → Tame.Signed.Cell p q → J (point p k) (point q k))
+    (symm : ∀ {a b : A}, J a b → J b a) (trans : ∀ {a b c : A}, J a b → J b c → J a c) : C.Realization A J
+@[expose] def Tame.Winding.Total : (Int → Prop) → Int → Prop :=
+fun W n => ∃ l, (∀ (i : Int), i ∈ l → W i) ∧ l.sum = n

@@ -1,0 +1,4 @@
+PlaneLoop.lean:109:19: warning: `surjective_of_nonzero_of_finrank_eq_one` has been deprecated: Use `surjective_of_ne_zero_of_finrank_eq_one` instead
+
+Hint: Replace the deprecated name:
+  surjective_of_no̵n̵e̲_̲zero_of_finrank_eq_one

@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "schema_url": "https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json",
+  "schema_sha256": "22bd0b61631535fc68efbdf01e3013362437673ac836d721dfbdf80773244ec3",
+  "metadata_sha256": "4e4afc80a4b12caac1877c97b0b1b1ce986ee84ac4db75025d55f3ab513c2d6c",
+  "limitation": "Upstream JSON Schema validation; not Palomar editorial review or all registry-specific checks."
+}

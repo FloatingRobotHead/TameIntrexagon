@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarTame.tame_intrexagon_complete",
+    "PalomarTame.tame_intrexagon_six",
+    "PalomarTame.Curvature.fary_milnor",
+    "PalomarTame.ClassicalKnots.second_hull",
+    "PalomarTame.ClassicalKnots.second_hull_segment",
+    "PalomarTame.ClassicalKnots.second_hull_contacts",
+    "PalomarTame.ClassicalKnots.milnor_six_intersections",
+    "PalomarTame.ClassicalKnots.six_distinct_coplanar_points"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

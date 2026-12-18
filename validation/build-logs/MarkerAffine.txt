@@ -1,0 +1,2 @@
+MarkerAffine.lean:21:46: warning: `AffineMap.linearMap_vsub` has been deprecated: Use `AffineMap.linear_apply_vsub` instead
+MarkerAffine.lean:59:69: warning: `AffineMap.linearMap_vsub` has been deprecated: Use `AffineMap.linear_apply_vsub` instead

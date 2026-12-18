@@ -1,0 +1,1 @@
+'Tame.ClassicalKnots.three_height_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]

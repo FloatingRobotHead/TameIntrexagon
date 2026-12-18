@@ -1,0 +1,12 @@
+TubeThin.lean:32:15: warning: `Set.setOf_or` has been deprecated: Use `Set.ofPred_or` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵o̵r̵o̲f̲P̲r̲e̲d̲_̲o̲r̲
+TubeThin.lean:32:24: warning: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+TubeThin.lean:42:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "Challenge.lean",
+    "bytes": 10931,
+    "sha256": "2711e76e9bdcf8bc7f9a0a1d81bf045d9550068a798f58a14fc14801f22a03b9"
+  },
+  {
+    "path": "Solution.lean",
+    "bytes": 11658,
+    "sha256": "dbaee757f1819a94189654f9ee5cae3fda22bbdcaa9a07f1b1ecc422b209d9c7"
+  },
+  {
+    "path": "comparator.json",
+    "bytes": 608,
+    "sha256": "72a3a364fe08d2e6d00f2ea1b3a9f5d6e47264923bb077235220e6b347fe2d96"
+  },
+  {
+    "path": ".lake/palomar-check/exports/challenge.ndjson",
+    "bytes": 82060876,
+    "sha256": "3cf2983cdc169800094dd7d93bc0574b24ac9f30ccc09cbda32ca2b6aceda161"
+  },
+  {
+    "path": ".lake/palomar-check/exports/negative.ndjson",
+    "bytes": 82060971,
+    "sha256": "b8effe3a5b6f8426a6fb333bc11962594481424b907f1d38d9e9bf477c57b760"
+  },
+  {
+    "path": ".lake/palomar-check/exports/solution.ndjson",
+    "bytes": 564517183,
+    "sha256": "0ccf1ec0d25f454c133fe19b93ad9a37d7b245d4e3c77b908285b1ac8425ed75"
+  },
+  {
+    "kind": "tool",
+    "name": "lean",
+    "bytes": 9024,
+    "sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00"
+  },
+  {
+    "kind": "tool",
+    "name": "lake",
+    "bytes": 13416,
+    "sha256": "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2"
+  },
+  {
+    "kind": "tool",
+    "name": "leanexport",
+    "bytes": 658144,
+    "sha256": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5"
+  },
+  {
+    "kind": "tool",
+    "name": "leanchecker",
+    "bytes": 59208,
+    "sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  {
+    "kind": "tool",
+    "name": "con-ron",
+    "bytes": 3649920,
+    "sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+  }
+]

@@ -1,0 +1,14 @@
+FlatTriangles.lean:25:28: warning: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead
+FlatTriangles.lean:26:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FlatTriangles.lean:28:6: warning: `Set.ncard_diff_singleton_add_one` has been deprecated: Use `Set.ncard_sdiff_singleton_add_one` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵ncard_s̲diff_singleton_add_one
+FlatTriangles.lean:33:40: warning: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead

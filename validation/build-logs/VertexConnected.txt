@@ -1,0 +1,4 @@
+VertexConnected.lean:157:15: warning: `Set.ncard_diff_singleton_add_one` has been deprecated: Use `Set.ncard_sdiff_singleton_add_one` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵ncard_s̲diff_singleton_add_one

@@ -1,0 +1,1 @@
+ConnectedFinite.lean:21:41: warning: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead

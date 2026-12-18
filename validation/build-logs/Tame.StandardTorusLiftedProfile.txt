@@ -1,0 +1,104 @@
+Tame/StandardTorusLiftedProfile.lean:37:37: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:38:36: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:38:36: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:45:37: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:46:36: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:53:61: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:53:61: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:53:61: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:53:61: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:53:61: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:54:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:54:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:54:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:54:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:61:71: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+Tame/StandardTorusLiftedProfile.lean:62:52: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!

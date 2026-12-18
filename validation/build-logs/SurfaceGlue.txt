@@ -1,0 +1,20 @@
+SurfaceGlue.lean:661:13: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  mem_s̲diff
+SurfaceGlue.lean:680:15: warning: `Set.image_diff` has been deprecated: Use `Set.image_sdiff` instead
+
+Hint: Replace the deprecated name:
+  image_s̲diff
+SurfaceGlue.lean:705:23: warning: `Set.union_diff_distrib` has been deprecated: Use `Set.union_sdiff_distrib` instead
+
+Hint: Replace the deprecated name:
+  union_s̲diff_distrib
+SurfaceGlue.lean:853:44: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+SurfaceGlue.lean:958:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲

@@ -1,0 +1,286 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[total={6.17in,8.77in},headheight=15pt,headsep=19pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,microtype,fancyhdr,xcolor}
+\definecolor{ink}{RGB}{24,49,65}
+\definecolor{leaf}{RGB}{13,99,94}
+\definecolor{slate}{RGB}{77,90,99}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}Knot Remanence}
+\fancyhead[R]{\small\sffamily\color{slate}Tame intrexagons}
+\fancyfoot[C]{\small\color{slate}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{slate}\thepage}\renewcommand{\headrulewidth}{0pt}}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.12em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.035}
+\raggedbottom
+\clubpenalty=9000 \widowpenalty=9000 \displaywidowpenalty=9000
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3.0ex plus -1ex minus -.2ex}{1.2ex plus .2ex}{\large\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2.6ex plus -.8ex minus -.2ex}{.8ex plus .2ex}{\normalsize\bfseries\color{leaf}}}
+\makeatother
+\setcounter{secnumdepth}{1}
+\pdfinfo{/Title (The tame intrexagon theorem) /Subject (An ambient isotopy argument and the six-point theorem)}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\color{leaf}KNOT REMANENCE\hfill 15 DECEMBER 2026}\par
+\vspace{5pt}
+\noindent{\LARGE\bfseries\color{ink}The tame intrexagon theorem}\par
+\vspace{4pt}
+\noindent{\large\itshape Ambient homeomorphisms and inscribed trefoils}\par
+\vspace{4pt}
+\noindent{\color{leaf}\rule{\linewidth}{0.65pt}}\par
+\vspace{5pt}
+\noindent
+A knot is a continuous embedding of the circle in three-dimensional Euclidean space. We call it \emph{tame} if a homeomorphism of the whole space takes its image to an embedded polygon. It is \emph{trivial} if an ambient isotopy takes its image to a round circle. An ambient isotopy starts at the identity and consists of homeomorphisms of the whole space. The forward and inverse maps must both be continuous in time and position together.
+
+\textbf{Theorem (tame intrexagon).} Every nontrivial tame knot contains six distinct points which, joined by straight segments in cyclic order on the knot, form an embedded trefoil of either handedness.
+
+In detail, parametrize the knot by a continuous map \(k:\mathbb R\to\mathbb R^3\) of period one, injective on \([0,1)\). There exist \[
+0\le t_0<t_1<t_2<t_3<t_4<t_5<1
+\] such that the six segments from \(k(t_i)\) to \(k(t_{i+1})\), with subscripts modulo six, form a simple polygon ambiently isotopic to one of the curves \[
+u\longmapsto
+\big((2+\cos 3u)\cos 2u,\ (2+\cos 3u)\sin 2u,\ \pm\sin 3u\big).
+\]
+
+This note proves the topological step and deduces the theorem from the geometric result proved in the accompanying Lean project. The project contains the full proof, including the winding and six-point arguments. Section 5 describes those arguments and identifies the precise results used here.
+
+\section{The topological step}\label{the-topological-step}
+
+Let \(O\) denote the horizontal unit circle. The geometric result applies to a tame knot \(K\) provided no ambient homeomorphism takes \(K\) to \(O\). To apply it with the stated hypothesis we need the following implication.
+
+\textbf{Proposition.} For every homeomorphism \(H\) of \(\mathbb R^3\), the set \(H(O)\) is ambiently isotopic to \(O\).
+
+An arbitrary \(H\) may reverse orientation. The conclusion specifies where the circle goes and leaves the final ambient map free. We first find a compact connected set in a plane whose image can also be put in a plane. The complement of the set in each plane will have exactly two components. The set itself need not be a simple closed curve. We will construct nested annuli around it in each plane, thicken the annuli, and use the overlap of the resulting shells to determine the effect of \(H\) on the unknot.
+
+We use ordinary compactness and separation of metric spaces, real-valued continuous extension from a closed subset of Euclidean space, and lifting for the covering \(\mathbb R\to\mathbb T=\mathbb R/\mathbb Z\). In particular, a continuous circle coordinate on a simply connected, locally path connected space has a real lift with any specified initial value over one point. All complementary components of a closed planar set are open and path connected, since every point of its complement has an open disk neighborhood in the complement.
+
+\subsection{A common planar set}\label{a-common-planar-set}
+
+Identify the horizontal plane with \(\mathbb R^2\) by \(i(x)=(x,0)\). Fix distinct \(a,b\) in the plane and put \[
+f(x)=\|H(i(x))-H(i(a))\|_2.
+\] For \(0<t<f(b)\), the level \(f^{-1}(t)\) is compact. Indeed the inverse image under \(H\) of the corresponding sphere is compact and its intersection with the horizontal plane is closed. Each path from \(a\) to \(b\) meets the level.
+
+Choose an inclusion-minimal closed subset \(C_t\) of the level meeting every such path. To justify minimality, consider a decreasing chain of closed separators. If a path missed their intersection, its compact image would be covered by their nested open complements, so one complement would contain the entire path. Thus the intersection still separates, and the minimal set exists by Zorn's lemma.
+
+The set \(C_t\) is nonempty by the straight path from \(a\) to \(b\). It is connected. Otherwise write it as the disjoint union of nonempty closed sets \(A,B\). There is a path from \(a\) to \(b\) avoiding \(A\) and another avoiding \(B\), by minimality. Choose a continuous real function \(u\) equal to zero on \(A\) and one on \(B\), for example the distance to \(A\) divided by the sum of the two distances. Let \(U\) be the component of \(a\) off \(C_t\). The circle coordinate equal to \(u\bmod 1\) on \(U\) and zero elsewhere is continuous since \(\partial U\subset C_t\). Lift it to a real function on the plane. On the complement of \(A\) another lift equals \(u-1\) in \(U\) and zero elsewhere. On the complement of \(B\) one equals \(u\) in \(U\) and zero elsewhere. Along each respective path, the global and local lifts differ by a constant integer. Their endpoint increments must agree, but the two local increments differ by one. This proves connectedness.
+
+Only countably many of the \(C_t\) can have three or more complementary components. For each such set choose three rational points in distinct components. Suppose disjoint compact connected sets \(A,B\) received the same triple. Let \(U\) be the component off \(A\) containing \(B\), and \(V\) the component off \(B\) containing \(A\). Then \(U\cup V\) is open and closed in the plane, because \(\partial U\subset A\subset V\) and \(\partial V\subset B\subset U\). It covers the plane. Two points of the triple must belong to the same one of \(U,V\), a contradiction. Distinct levels are disjoint, proving the countability assertion. Choose a remaining level and put \(C=C_t\). Its complement has exactly two components.
+
+The image \(H(i(C))\) lies on a sphere of radius \(t\). There is a point of the sphere outside the image of the entire plane. Follow the image under \(H\) of the perpendicular half-line from \(i(a)\). It leaves every compact set because \(H^{-1}\) takes compact sets to compact sets, so it reaches the sphere. Injectivity gives the required omission. Translate the center to the origin and rotate this omitted point to the north pole. These operations are ambient isotopies. Write \((x,z)\) for the resulting coordinates. By compactness choose \(\delta>0\) such that \(t-z\ge\delta\) on the transformed image of \(C\).
+
+Apply two homeomorphisms in succession, first \[
+(x,z)\longmapsto\left(\frac{\delta}{\max\{\delta,t-z\}}x,z\right)
+\] and then, using \(y\) for the new horizontal coordinate, \[
+(y,z)\longmapsto
+\left(y,z-t\,\frac{\|y\|_2^2-\delta^2}{\|y\|_2^2+\delta^2}\right).
+\] Interpolate the positive multiplier from one and the vertical subtraction from zero. Division by the multiplier and addition of the subtracted term give continuous inverses. On the chosen set, \(\|y\|_2^2=\delta^2(t+z)/(t-z)\), so the final height is zero. Denote the composite of the translation, rotation and these two operations by \(J\). Thus \(JH(i(C))=i(D)\) for a compact connected plane set \(D\) homeomorphic to \(C\).
+
+\subsection{Why the image also has two complementary components}\label{why-the-image-also-has-two-complementary-components}
+
+We give the argument because a homeomorphism from \(C\) to \(D\) need not extend to a homeomorphism of their planes. For a compact plane set \(X\), consider continuous maps \(X\to\mathbb T\) modulo maps admitting a continuous lift to \(\mathbb R\). Addition is pointwise. This group depends only on the space \(X\), since both the maps and their lifts can be composed with a homeomorphism.
+
+\textbf{Detection by angles.} The complement of \(X\) has exactly one unbounded component, since the exterior of any disk containing \(X\) is path connected. For each bounded component choose a point \(p\) in it and take the argument of \(x-p\) in turns on \(X\). The resulting classes are independent over the integers.
+
+Indeed, suppose a finite combination lifts. Fix one term \(m\arg(x-p)\) and call the sum of the others \(v\). Extend the real lift continuously to the plane as \(g\). On the component \(U\) of \(p\) use the circle coordinate \((g\bmod 1)-v\), and off \(U\) use \(m\arg(x-p)\). The other marked points lie outside \(\overline U\), so \(v\) is continuous on \(\overline U\). The two formulas agree on \(\partial U\subset X\). The resulting coordinate lifts on the plane. On a sufficiently large circle centered at \(p\) the lifted coordinate must return to its initial value, whereas a lift of \(m\arg(x-p)\) gains \(m\). Hence \(m=0\) for every term.
+
+\textbf{An upper bound from finitely many zeros.} Represent a circle coordinate on \(X\) by a unit complex number and extend its two real coordinates to the plane. On a large square with \(X\) in its interior, approximate the extension by affine interpolation on a finite triangular grid. Uniform continuity makes the error on \(X\) less than \(1/4\) for a fine enough grid. Perturb the finitely many vertex values by less than \(1/4\) so that each triangle has three noncollinear image vertices. One can choose each value outside finitely many previously chosen points and lines. The affine map on each triangle then has at most one zero. On \(X\) it differs from the unit vector by less than \(1/2\), so its argument represents the same class. Indeed, the quotient by the unit vector lies in the open right half-plane and has a continuous argument there.
+
+If the complement is connected, choose a closed disk containing \(X\) in its interior. If it has two components, choose a closed annulus centered at a point of the bounded component, with the inner disk in that component and the outer circle beyond \(X\). Make these choices before approximating either coordinate, with the entire outer disk strictly inside the large square. All zeros in that disk in the unbounded component can be moved into the region between the disk and the square. Choose a slightly larger concentric circle inside the square. Follow a path to a point beyond this circle up to its first meeting with the circle. This part of the path stays inside the square. Paths in the bounded component stay inside the outer disk, since its exterior belongs to the unbounded component.
+
+For two maps take the union of their zero sets. Move the finitely many marked points in the chosen disk or annulus one at a time to distinct unoccupied destinations, fixing \(X\), the other marked points and the exterior of the square. In the bounded component the destination is the open inner disk. Each motion can avoid the other marked points by small disk detours along a path in the open component. To realize the path, subdivide it into short steps inside disks avoiding \(X\), the other points and the square boundary. For a step \(p\mapsto p+w\) of length less than the supporting disk radius \(r\) centered at \(p\), use \[
+x\longmapsto x+\max(0,1-\|x-p\|_2/r)\,w .
+\] The added function has Lipschitz constant less than one, so the inverse at any point is obtained by contraction and is continuous. Compactness of the path gives a positive clearance from the forbidden closed set and allows a finite subdivision. Precompose the approximations with the inverse of the composite motion. This leaves the maps unchanged on \(X\) and puts all their zeros outside the disk or annulus.
+
+On a disk the resulting arguments lift, so a connected complement gives the zero group. On an annulus lift the arguments in polar coordinates with angle in \(\mathbb R\). Each lift changes by a constant integer after one turn, since the difference is continuous and integer valued on a connected strip. For two coordinates choose integers \(m,n\), not both zero, annihilating the pair of increments. The corresponding linear combination of lifts is periodic and descends to the annulus. Thus any two classes on \(X\) are dependent when the complement has two components.
+
+For \(C\) there is a nonzero class and every pair is dependent. The same holds for \(D\). The zero-group test rules out a connected complement of \(D\), and angle detection rules out three or more components. This proves the claim.
+
+\section{Nested annuli without a regularity assumption}\label{nested-annuli-without-a-regularity-assumption}
+
+For the rest of the plane construction use the maximum norm, so disks are squares. Write \(B[r]=\{x:\|x\|_\infty\le r\}\) and \[
+B[r,R]=\{x:r\le\|x\|_\infty\le R\}.
+\] Let \(X\) be a compact connected plane set with exactly two complementary components. Translate a point of its bounded component to zero. Denote the translated set by \(K\) and its bounded complementary component by \(U\). Choose \(0<r<R\) with \[
+r<\|x\|_\infty<R\quad(x\in K).
+\] These choices are possible by compactness. Then \(B[r]\subset U\) by connectedness, and every point of norm at least \(R\) belongs to the unbounded component by the outward ray from that point.
+
+\subsection{Compression in the bounded component}\label{compression-in-the-bounded-component}
+
+We first prove that for every compact \(E\subset U\), every \(p\in U\) and every open neighborhood \(V\) of \(p\) there is a plane homeomorphism \(G\) fixed off \(U\), mapping \(E\) into \(V\) and equal to a positive homothety about \(p\) near \(p\).
+
+\textbf{A finite family of rectangles.} Cover \(E\cup\{p\}\) by finitely many open disks whose closures lie in \(U\), and join their centers to \(p\) by paths in \(U\). The union of the closed disks and paths is compact and connected, so a sufficiently fine square grid has all closed cells meeting this union contained in \(U\). Their union \(T\) is compact and connected. Every complementary component of \(T\) is open. There is a single one containing \(K\), because \(K\) is connected. This component also contains all of \(U^c\). Indeed the unbounded component of \(K^c\) misses \(T\) and has a boundary point in \(K\), so it lies in the same component off \(T\) as \(K\).
+
+Fill \(T\) by adjoining all its complementary components except the one containing \(K\). The resulting set \(P\) lies in \(U\), is closed and bounded, and is connected since every adjoined component has boundary in \(T\) and touches \(T\) in its closure. It is a union of finitely many closed grid squares. In fact each unused open cell lies in a single complementary component of \(T\), and its closure is included if that component is filled. Any added grid-boundary point lies in the open filled region near some of these cells. Boundedness leaves only finitely many cells.
+
+In each vertical column combine consecutive squares into maximal rectangles. No point belongs to three rectangles. A point belongs to at most two columns, and different rectangles in the same column are disjoint. Form a graph with one vertex per rectangle and an edge for any nonempty intersection, including a single corner. It is connected because \(P\) is connected and the cover is finite and closed.
+
+This graph is a tree. For each edge \(I,J\) put a continuous real function on \(I\) equal to one on \(I\cap J\) and zero at its intersections with all other rectangles. Those two compact sets are disjoint by the absence of triple intersections. Use the ratio of distances as before, or the constant one if the second set is empty. Reduce the function modulo one and extend by zero on every other rectangle. The resulting circle coordinate on \(P\) has a real lift since \(P^c\) is connected, by Section 1. On \(I\) the lift differs from the original function by a constant integer \(k\). On each other rectangle the lift is constant. In particular the constant is \(k+1\) on \(J\) and \(k\) on every other neighbor of \(I\). A path of edges from \(I\) to \(J\) avoiding their edge would force those two constants to agree. Thus each edge is a bridge.
+
+\textbf{Contracting the rectangles.} For a compact convex rectangle \(L\), a point \(q\in L\), and \(0<\eta<1\), put \[
+F(x)=q+\alpha(x)(x-q),\qquad
+\alpha(x)=\min\{1,\max\{\eta,\operatorname{dist}(x,L)/\epsilon\}\}.
+\] On a ray from \(q\), distance to \(L\) is nondecreasing. Scaling a candidate nearest point toward \(q\) by a factor between zero and one leaves it in \(L\) and scales the distance by that factor. The new radial coordinate is therefore strictly increasing, starts at zero and is the original coordinate outside a bounded set. This continuous bijection is a homeomorphism, since it is the identity outside a compact set and hence proper. The map is an exact contraction of ratio \(\eta\) near \(L\) and is fixed at distance at least \(\epsilon\) from \(L\).
+
+Root the tree at a rectangle containing \(p\). If only the root remains, the formula with \(q=p\) and small \(\eta,\epsilon\) proves the assertion. Otherwise choose a leaf \(L\) other than the root and let \(N\) be its sole neighbor. Inductively obtain a map \(G_0\) taking all remaining rectangles into \(V\), with the prescribed behavior at \(p\) and off \(U\). Take \(q\in L\cap N\), choosing \(p\) if \(p\in L\). This last choice is possible because the root contains \(p\) and \(N\) is then that root. Choose \(\epsilon\) so that the support of \(F\) stays in \(U\), misses all remaining rectangles except \(N\), and misses a neighborhood of \(p\) if \(p\notin L\). Each excluded closed set is disjoint from the compact leaf. The map takes \(N\) into itself by convexity. Make \(\eta\) so small that \(F(L)\) lies in \(G_0^{-1}(V)\), an open neighborhood of \(q\). Then \(G_0F\) has the required properties. This induction uses one fewer rectangle at each step.
+
+\subsection{Keeping the old boundaries under control}\label{keeping-the-old-boundaries-under-control}
+
+Fix any open neighborhood \(W\) of \(K\). We construct a homeomorphism \(g\) of the plane and numbers \(a,d\) such that \[
+\begin{gathered}
+0<a<r<R<d,\qquad g|_K=\mathrm{id},\\
+g(B[r,R])=B[a,d],\qquad g^{-1}(B[r,R])\subset W .
+\end{gathered}
+\] The equality controls the old annulus. The inclusion puts the new one inside the prescribed neighborhood.
+
+Choose \(r'>r\) with \(B[r']\subset U\) by the strict lower bound on \(K\) and compactness. The set \[
+E=(\overline U\setminus W)\cup B[r']
+\] is compact and contained in \(U\), because \(\partial U\subset K\). Apply compression at \(p=0\) with destination the open disk of radius \(r\). Near zero the resulting map \(G\) is \(x\mapsto cx\) for some \(c>0\). Choose \(0<s<r\) small enough that this formula holds on \(B[s]\) and \(a=cs<r\). Before applying \(G\), use a radial change taking \(B[r]\) to \(B[s]\) and fixed at and beyond \(r'\). Interpolate the three radius pairs \((0,0),(r,s),(r',r')\) linearly. The resulting composite \(h\) maps \(B[r]\) exactly onto \(B[a]\), fixes zero and \(U^c\), and sends \(U\setminus W\) into the open disk of radius \(r\). For the last assertion the preliminary change fixes every point outside \(B[r']\) and keeps every point inside \(B[r']\) in \(E\).
+
+To treat the unbounded component use the inversion \(I(x)=x/\|x\|_\infty^2\) off zero. It exchanges zero and infinity on the one-point compactification. The bounded component of the complement of \(I(K)\) is the image of the unbounded component with zero adjoined. Indeed the latter component contains the exterior of a disk, so its image with zero adjoined is open and connected. The other image is unbounded and connected, since deleting zero from the open connected set \(U\) leaves it path connected by a disk detour. Apply the previous construction to \(I(K)\), radius \(1/R\) and neighborhood \(I(W\setminus\{0\})\). Conjugate the resulting homeomorphism by \(I\). It fixes zero and infinity after conjugation, so restricts to a plane homeomorphism. The conjugated map fixes \(U\) and \(K\), takes \(B[R]\) onto \(B[d]\) with \(d>R\), and moves all points of the unbounded component outside \(W\) to norms greater than \(R\).
+
+Compose this map with \(h\). Each map fixes the complement of the component where it acts, so by injectivity each preserves that component. In particular \(h\) preserves \(B[R]\) as a set since \(U\) lies inside it, and the outer map fixes \(B[a]\) pointwise. The composite \(g\) therefore carries the two disks to the two specified disks, fixes \(K\), and sends every point outside \(W\) outside \(B[r,R]\). This proves both claims, including the boundary circles in the annulus.
+
+\subsection{One chart for two annuli}\label{one-chart-for-two-annuli}
+
+Let \(E_0\) be the initial translation, so that \(E_0(X)=K\). Use the family of annuli \[
+S=F^{-1}(B[r,R])\qquad\text{for all plane homeomorphisms }F\text{ with }F(X)=K .
+\] It contains the annulus obtained from \(E_0\). For any member \(S\) and any open neighborhood \(V\) of \(X\), apply the preceding construction with \(W=F(V)\). Set \(G=gF\) and \(T=G^{-1}(B[r,R])\). Since \(g\) fixes \(K\), we have \(G(X)=K\) again, so \(T\) belongs to the same family. The strict bounds on \(K\) put \(X\) in the interior of \(T\), and the inverse image inclusion gives \(T\subset V\). Moreover \[
+G(S)=B[a,d],\qquad G(T)=B[r,R].
+\] A single increasing, piecewise linear change of radius fixing zero and sending \(a,r,R,d\) respectively to \(e^{-1},e^{-1/2},e^{1/2},e\) normalizes both annuli. Here the exponential base is Euler's number. Extend with slope one beyond \(d\). The resulting radial map and its inverse are continuous at zero because the new and inverse radii tend to zero. This construction can be repeated with the new chart, without moving \(X\) in the original plane.
+
+\section{From nested annuli to an ambient isotopy}\label{from-nested-annuli-to-an-ambient-isotopy}
+
+Write \(O\) for the unit circle in the horizontal plane of \(\mathbb R^3\). We say that a homeomorphism \(H\) of \(\mathbb R^3\) \textbf{preserves the unknot} if \(H(O)\) is ambiently isotopic to \(O\). Throughout, the ambient maps and their inverses must depend continuously on time and position.
+
+\textbf{Lemma.} Let \(H\) be a homeomorphism of \(\mathbb R^3\). Suppose \(L\) and \(H(L)\) are compact subsets of the horizontal plane. For each of them, identified with a set \(K\) in \(\mathbb R^2\), suppose there is a nonempty family of closed annuli with the following property. Given a member \(S\) and an open neighborhood \(V\) of \(K\), one can find a member \(T\) with \(K\subset\operatorname{int}T\) and \(T\subset V\), and a single homeomorphism of the plane taking \(S,T\) respectively to \[
+A_1,\quad A_{1/2},\qquad
+A_r=\{x\in\mathbb R^2\mid e^{-r}\leq\|x\|_\infty\leq e^r\}.
+\] Then \(H\) preserves the unknot.
+
+The proof needs only one open set where the action of \(H\) can be understood. We will use two overlapping torus shells to produce such a set. Their coordinate change need have no regularity beyond continuity in both directions.
+
+\subsection{Why agreement on one open set suffices}\label{why-agreement-on-one-open-set-suffices}
+
+Write \(X\sim Y\) if an ambient isotopy carries the set \(X\) to the set \(Y\). Homeomorphisms preserving the unknot form a group. Indeed, conjugating an ambient isotopy by \(J\) carries any equivalence \(X\sim Y\) to \(J(X)\sim J(Y)\). Hence \(H(O)\sim O\) and \(J(O)\sim O\) give \(JH(O)\sim J(O)\sim O\). Conjugating \(H(O)\sim O\) by \(H^{-1}\) gives \(O\sim H^{-1}(O)\). Here symmetry of \(\sim\) follows by taking the inverse family, and transitivity by composing the two families at each time.
+
+If \(H\) agrees with a map \(G\) in this group on a nonempty open set, then \(F=G^{-1}H\) fixes a ball about some point \(p\). For \(0<s\leq1\) put \[
+F_s(x)=p+s^{-1}\big(F(p+s(x-p))-p\big),\qquad F_0(x)=x.
+\] Each positive-time map is a conjugate of \(F\), with inverse given by the same formula for \(F^{-1}\). Both families are the identity on each fixed bounded set for all sufficiently small \(s\), so both are jointly continuous at time zero. Thus \(F\) is isotopic to the identity and \(H\) preserves the unknot.
+
+Every invertible affine map preserves the unknot. Translations can be performed continuously. For a linear map, precompose if necessary with reflection in the horizontal plane, which fixes \(O\), to make its determinant positive. Gram--Schmidt on the columns gives a rotation times an upper triangular matrix with positive diagonal. The triangular matrix can be joined to the identity by linear interpolation, and the rotation by varying its angle about its axis. These paths consist of invertible matrices and their inverses vary continuously.
+
+We also need the product map \((x,z)\mapsto(f(x),g(z))\), with \(f\) a plane homeomorphism and \(g\) a line homeomorphism. Its image of \(O\) lies at height \(g(0)\). Apply the shear \[
+(x,z)\longmapsto (x,z+s((f^{-1}(x))_1-g(0))),\qquad 0\leq s\leq1,
+\] where the subscript means the first coordinate. Its inverse subtracts the same term. At time one the horizontal positions at height \(h\in[-1,1]\) are \[
+p_\pm(h)=f\big(h,\pm\sqrt{1-h^2}\big).
+\] They coincide only at the endpoints. Translate each horizontal plane by minus their midpoint, turning on the translation linearly in time and extending the midpoint constantly past each endpoint. The pair is now \(\pm v(h)\), where \(v=(p_+-p_-)/2\) vanishes precisely at \(h=\pm1\) on this interval.
+
+For \(-1<h<1\), choose a continuous angle \(\theta(h)\) rotating \(v(h)\) to the positive first axis. Such a choice exists by lifting the direction on an interval to a real angle. With \(r=\|v(h)\|_2\), rotate the circle of radius \(d\) at this height by \[
+s\theta(h)\max(0,2-d/r).
+\] Outside the open height interval take the identity. The radius is unchanged, so reversing the angle gives the inverse. Points at radius \(d\geq2r\) are fixed. Each remaining point moves by at most \(2d\leq4r\), even if \(\theta\) is unbounded. This proves joint continuity at both ends. Finally, writing \(b=(1-s)r+s\sqrt{1-h^2}\), take the increasing linear map from \([-r,r]\) onto \([-b,b]\) in the first coordinate, extending by translations on both rays. Its inverse exchanges \(r,b\). Both displacements are bounded by \(|b-r|\), so the identity extension to the remaining heights is continuous in both directions. The resulting circle is round in a vertical plane. A rotation takes it to \(O\).
+
+\subsection{Shell coordinates}\label{shell-coordinates}
+
+Set \(Q=(\mathbb R/\mathbb Z)^2\), let \(Y=Q\times\mathbb R\), and let \(\pi:\mathbb R^2\times\mathbb R\to Y\) reduce the first two coordinates modulo one. A shell between closed neighborhoods \(U\) and \(V\subset\operatorname{int}U\) will be parametrized by an open embedding \(s:Y\to\mathbb R^3\) taking \(Q\times[0,1]\) onto \(U\setminus\operatorname{int}V\), with the faces at heights \(0,1\) on \(\partial U,\partial V\), respectively.
+
+Use products \(S\times[-R,R]\) with \(R>0\) and \(K\subset\operatorname{int}S\) as neighborhoods. They can be chosen arbitrarily small around \(K\times\{0\}\), since compactness gives a planar neighborhood of \(K\) times a small closed interval inside any given spatial neighborhood. The annulus hypothesis supplies a member inside that planar neighborhood. Given one such product, its next product can also be chosen arbitrarily small, taking a strictly smaller half-height. A single product homeomorphism takes the two products to \(A_1\times[-1,1]\) and \(A_{1/2}\times[-1/2,1/2]\). For the height coordinate use increasing piecewise linear interpolation of the four endpoints, extended to both rays. This product map preserves the unknot by the preceding argument.
+
+For the normalized products let \(w:\mathbb R/\mathbb Z\to\partial[-1,1]^2\) run once homeomorphically around the square. Define \(s\) by \[
+(q_1,q_2)=2^{-h}w(\beta),\qquad
+s(\alpha,\beta,h)=\big(e^{q_1}w(\alpha),q_2\big).
+\] For a point \((x,z)\) in its image we recover \(q=(\log\|x\|_\infty,z)\), then \(h=-\log_2\|q\|_\infty\). The two directions \(x/\|x\|_\infty,q/\|q\|_\infty\) recover \(\alpha,\beta\). These formulas give a continuous inverse on the open set where \(x\ne0\) and \(q\ne0\). Membership in the normalized product of radius \(r\) means \(x\ne0\) and \(\|q\|_\infty\leq r\). Equality is its boundary since one can vary \(h\) across the level. Thus the unit band parametrizes exactly the required shell.
+
+The useful property of each chart is that every nonempty open subset of the shell contains a nonempty open set on which \[
+s(\pi(Ax))=x
+\] for some ambient homeomorphism \(A\) preserving the unknot. To see this, lift the chart coordinates to real variables and avoid the four corners in each angular coordinate. This is possible in every open subset since each finite set of excluded angles has empty interior. Away from corners, each polar operation \((u,v)\mapsto e^v w(u)\) is, up to signs and permutations, \((u,v)\mapsto(e^v,e^v k(u))\) with \(k\) continuous and strictly monotone on a small interval. Extend \(k\) and the exponential from small closed intervals around the chosen inputs to line homeomorphisms by affine tails of the proper sign. After these one-dimensional changes the remaining operation is \((a,b)\mapsto(a,ab)\) near \(a>0\). Replace the multiplier by \(\max(a,\delta)\) with \(0<\delta\) smaller than the chosen \(a\). Division gives the inverse. With the unused coordinate fixed, each extended operation agrees with an invertible affine map on some nonempty open set, hence preserves the unknot. Composing the extensions of both polar operations and the affine changes gives a global homeomorphism agreeing locally with \(s\pi\). Its inverse is the required \(A\) after restricting to a smaller open set. Undoing the product normalization preserves this property by the group argument.
+
+\subsection{Extending the transition across the ends}\label{extending-the-transition-across-the-ends}
+
+Choose a source product \(U\) around \(L\). Choose a target product \(V\) around \(H(L)\) inside \(H(\operatorname{int}U)\). Choose the next source product \(U'\) inside \(H^{-1}(\operatorname{int}V)\), then the next target product \(V'\) inside \(H(\operatorname{int}U')\). The four neighborhoods in target space thus satisfy \[
+V'\subset\operatorname{int}H(U'),\qquad
+H(U')\subset\operatorname{int}V,\qquad
+V\subset\operatorname{int}H(U).
+\] Let \(s,t\) be the source and target charts, and put \(a=H\circ s\). Denote their target-space bands by \(P=a(Q\times[0,1])\) and \(R=t(Q\times[0,1])\). Write \(a_i(u)=a(u,i)\) and \(t_i(u)=t(u,i)\). Since \(P=H(U)\setminus\operatorname{int}H(U')\) and \(R=V\setminus\operatorname{int}V'\), the nesting puts \(a_0(Q)\) outside \(R\) and \(t_1(Q)\) outside \(P\). It puts \(t_0(Q)\) in \(\operatorname{int}P\) and \(a_1(Q)\) in \(\operatorname{int}R\), with these last two faces disjoint. In particular the interiors overlap, by moving slightly from \(t_0(u)\) to positive \(t\)-height.
+
+Write \[
+D=P\cap R,\quad C_0=P\setminus\operatorname{int}R,\quad
+C_1=R\setminus\operatorname{int}P,\quad E=P\cup R.
+\] These are compact. Since the embeddings are open and extend past both faces, the interior of each band corresponds exactly to heights in \((0,1)\). Consequently \(C_0\cap D=t_0(Q)\) and \(C_1\cap D=a_1(Q)\). We claim there is a homeomorphism \(F:C_0\to C_1\) satisfying \[
+F(a_0(u))=a_1(u),\qquad F(t_0(u))=t_1(u).
+\]
+
+Indeed, \(t_0(Q)\) lies in the open set \(\operatorname{int}P\setminus a_0(Q)\). By compactness of \(Q\) there is \(\varepsilon>0\) such that \(t(Q\times[-\varepsilon,0])\) lies in \(\operatorname{int}P\) and misses \(a_0(Q)\). In \(C_0\), stretch this short collar linearly in the height coordinate from \([-\varepsilon,0]\) onto \([-\varepsilon,1]\), keeping the rest fixed. The remainder \(C_0\setminus t(Q\times(-\varepsilon,1))\) is closed and meets the expanded collar exactly in its face at \(-\varepsilon\). Pasting along that face gives a homeomorphism \(C_0\to E\), fixing \(a_0\) and taking \(t_0\) to \(t_1\) with the same parameter. Using the reversed chart \((u,h)\mapsto a(u,1-h)\) in the same construction gives a homeomorphism \(C_1\to E\) fixing \(t_1\) and taking \(a_1\) to \(a_0\). Composing the first homeomorphism with the inverse of the second proves the claim.
+
+Let \(\tau\) increase height by one on \(Y\). For \(p\in Q\times[0,1]\) define \[
+G(p)=
+\begin{cases}
+t^{-1}(a(p)) & a(p)\in D,\\
+\tau^{-1}t^{-1}(F(a(p))) & a(p)\in C_0.
+\end{cases}
+\] On \(t_0(Q)\) the formulas agree since \(F(t_0(u))=t_1(u)\). On the two end faces \(G(u,1)=\tau G(u,0)\) since \(F(a_0(u))=a_1(u)\). Hence the rule \(G\tau^n=\tau^nG\) gives a continuous map on \(Y\) by pasting on the locally finite closed unit bands. Its inverse uses \(a^{-1}t\) over \(D\) and \(\tau a^{-1}F^{-1}t\) over \(C_1\), then the same periodic extension. The two inverse formulas agree on \(a_1(Q)\), and match at the end faces by the identity for \(t_0\). Substitution on the two pieces cancels the shifts and proves both inverse identities. Vertical displacement is continuous and periodic, hence bounded by some \(B\) on all of \(Y\).
+
+\subsection{Lifting and rescaling}\label{lifting-and-rescaling}
+
+Use the chart property first for \(t\) inside the open overlap and then for \(s\) inside its chosen patch pulled back by \(H\). We obtain ambient homeomorphisms \(A,J_0\) preserving the unknot and a nonempty open set \(W\) on which \[
+s\pi A(x)=x,\qquad t\pi J_0H(x)=H(x).
+\] Both coordinate points lie in the unit bands by injectivity of the charts. The first branch of \(G\) therefore yields \[
+\pi M(y)=G\pi(y)\quad(y\in A(W)),\qquad M=J_0HA^{-1}.
+\] Fix \(y_0\in A(W)\). Lift \(G\pi\) to a map \(P_0\) of \(\mathbb R^3\) with \(P_0(y_0)=M(y_0)\). The two circle coordinates lift separately by the covering \(\mathbb R\to\mathbb R/\mathbb Z\) since the domain is simply connected and locally path connected. The height coordinate is unchanged by \(\pi\). Lifting \(G^{-1}\pi\) from \(M(y_0)\) to \(y_0\) gives its inverse by uniqueness of lifts. Since \(\pi\) is locally injective at \(M(y_0)\), continuity gives \(P_0=M\) on a neighborhood of \(y_0\).
+
+There is a short rescaling argument here because the construction of \(G\) preserves the unit vertical shift. For every \(n\in\mathbb Z^3\), \[
+P_0(y+n)-P_0(y)\in\mathbb Z^3 .
+\] Indeed, \[
+\pi(P_0(y+n))=G\tau^{n_3}\pi(y)=\tau^{n_3}\pi(P_0(y)).
+\] Thus the first two coordinates project to the same point of \(Q\) and the last coordinate increases by \(n_3\). By continuity this integer vector is independent of \(y\). Composing two translations proves additivity in \(n\). Applying the same reasoning to the inverse lift and using the two inverse identities shows that the increments are \(Cn\) for some \(C\in\mathrm{GL}_3(\mathbb Z)\).
+
+It follows that \(N=C^{-1}P_0\) and \(N^{-1}\) commute with every integer translation. Their displacements from the identity are bounded by a common constant \(b\) on the unit cube by compactness, hence everywhere by periodicity. For \(0<s\le1\) put \[
+N_s(y)=sN(y/s),\qquad N_0(y)=y .
+\] For positive time the inverse has the same formula with \(N^{-1}\). Both displacements are bounded by \(sb\), giving joint continuity at zero for both families. Thus \(N\) is isotopic to the identity. Restoring the invertible linear factor proves that \(P_0\) preserves the unknot. Agreement on one open set gives the same conclusion for \(J_0HA^{-1}\) and hence for \(H\). \(\square\)
+
+The formal proof uses only the bounded vertical displacement of \(G\) after constructing the transition. It chooses separate horizontal and vertical scales to handle arbitrary horizontal displacement as the height increases. The argument above uses the stronger translation identity that the same construction supplies.
+
+\section{Completion of the topological proof}\label{completion-of-the-topological-proof}
+
+Return to the arbitrary homeomorphism \(H\) of the proposition. Section 1 supplied an ambient homeomorphism \(J\) isotopic to the identity and compact connected plane sets \(C,D\), each with two complementary components, such that \(JH(i(C))=i(D)\). Section 2 supplies the annulus family of Section 3 separately for \(C\) and \(D\). Apply the lemma of Section 3 with \(L=i(C)\) and with \(JH\) as its homeomorphism. We obtain \(JH(O)\sim O\). Since \(J\) is isotopic to the identity, \(H(O)\sim JH(O)\). Transitivity proves the proposition.
+
+Consequently for every subset \(S\subset\mathbb R^3\), \[
+S\sim O\quad\Longleftrightarrow\quad
+\text{some homeomorphism of }\mathbb R^3\text{ carries }S\text{ onto }O.
+\] The forward implication uses the terminal homeomorphism of the isotopy. For the reverse implication, if \(F(S)=O\) then \(S=F^{-1}(O)\), to which the proposition applies. The argument needed only two overlapping shells. It never required a single chart on an entire deleted neighborhood of a possibly complicated separator.
+
+\section{The six points on the original knot}\label{the-six-points-on-the-original-knot}
+
+We use the following geometric theorem from the accompanying proof. Its input and output concern the same parametrization \(k\).
+
+\textbf{Geometric theorem} (\texttt{Tame.tame\_intrexagon\_of\_no\_homeomorphism}). Suppose a homeomorphism of three-space takes \(K=k(\mathbb R)\) to an embedded polygon and no homeomorphism of three-space takes \(K\) to \(O\). Then some six increasing parameters in \([0,1)\) give a simple trefoil hexagon on \(k\).
+
+\textbf{Proof of the tame intrexagon theorem.} Suppose \(K\) is tame and \(K\not\sim O\). Section 4 rules out every ambient homeomorphism from \(K\) onto \(O\). The geometric theorem applies and gives the asserted parameters. In particular all six straight segments are drawn between the original curve points. A homeomorphism used to recognize tameness need not preserve even one straight segment. \(\square\)
+
+\subsection{Where the geometric theorem enters}\label{where-the-geometric-theorem-enters}
+
+The following is a guide to the longer Lean argument. The complete derivations of the two results used in this guide are in the source archive.
+
+For an initial parameter \(x\) and a gap \(d\in[\tau,1-\tau]\) put \(A=k(x)\), \(B=k(x+d)\). Continue the secant beyond \(B\) along \[
+S_{x,d}(r)=B+r\,\frac{B-A}{\|B-A\|_2},\qquad
+P_{x,d}(r)=\int_0^r\operatorname{dist}(S_{x,d}(u),K)\,du .
+\] Take \(L=\operatorname{diam}(K)+2\). The next statement describes the contact information used in the geometry. The initial coordinate \(x\) lies in \(\mathbb R/\mathbb Z\).
+
+\textbf{Uniform contact theorem.} Under the hypotheses of the geometric theorem, there are \(0<\rho<1/10\), \(0<\tau<1/4\) and \(\sigma>0\) with the following property. Add any finite number \(m\) of parameters \(v\in[0,1]^m\). Write \(p=(x,d,v)\). Take any continuous family of maps \(R_p:\mathbb R\to\mathbb R^3\), jointly continuous with their argument, with \[
+\|R_p(u)-S_{x,d}(u)\|_2\le\sigma\qquad (0\le u\le L).
+\] For each \(j\) prescribe a continuous scalar function \(F_j(p)\) negative on \(v_j=0\) and positive on \(v_j=1\). Then some common zero \(p\) of all the \(F_j\) admits offsets \(a,b\in[0,1]\) and stations \(r,s\in[0,L]\) with \[
+\begin{gathered}
+R_p(r)=k(x+a),\qquad R_p(s)=k(x+b),\\
+\min\{a,d-a,b-d,1-b,|r-s|\}\ge\sigma,\qquad
+\min\{P_{x,d}(r),P_{x,d}(s)\}\ge\rho^2/2.
+\end{gathered}
+\] The two hits lie on opposite arcs cut off by \(A,B\). The progress integrals are computed on the original rays. In particular a straight interval lying in the knot contributes zero progress.
+
+The proof in \texttt{ManyHits.lean} shows that failure of these contacts produces a finite family of escaping paths with total longitudinal winding one. A polygonal chart converts them into loops contractible off its core in the one-point compactification. The theorem \texttt{WeakSakuma.winding\_one\_pl}, proved in \texttt{SakumaVI.lean}, makes this polygonal core ambiently isotopic to a circle. Composing its final map with the chart would give a homeomorphism from the original knot onto the round circle, a contradiction.
+
+\textbf{Geometric implication.} For a continuous embedded circle, the uniform contact conclusion alone implies an inscribed trefoil hexagon. The formal statement is \texttt{Tame.uniform\_intrexagon}. The proof assumes there is no such hexagon. It uses the freedom to prescribe the auxiliary equations to force a planar section whose contacts survive arbitrarily small local changes of the test rays. The selection argument in \texttt{StrongChoice.lean} rules out distinct planar components and reduces the surviving case to a single interval with specified opposite signs at its ends. The removal argument in \texttt{EqualSignsPatch.lean} first modifies the test on short pieces near the two ends so as to exclude new hits in the selected neighborhood, then makes a smaller change to remove the remaining hits. This contradicts survival. The proof changes the tests while keeping the knot fixed throughout.
+
+The final Lean theorem \texttt{Tame.tame\_intrexagon\_complete} has type \texttt{Tame.MainClaim}. The expansion \texttt{Tame.tame\_intrexagon\_six} also displays vertex injectivity, injectivity on all half-open edges and the isotopy of the union of the six closed segments. Assigning the initial vertex to each outgoing half-open edge counts every vertex once and tests all other coincidences between edges.
+
+\end{document}

@@ -1,0 +1,10 @@
+ClusterSigns.lean:98:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ClusterSigns.lean:68:4: warning: Unused tactic linter: `change r * d < r * h x` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ClusterSigns.lean:77:4: warning: Unused tactic linter: `change r * h x < r * d` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

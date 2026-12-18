@@ -1,0 +1,4 @@
+TubeParam.lean:65:16: warning: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲

@@ -1,0 +1,173 @@
+# Public submission metadata. Review authorship and licensing before publication.
+version: "v0.4"
+
+project:
+  name: "Inscribed trefoils in nontrivial tame knots"
+  description: >-
+    A Lean formalization of the claim that every nontrivial tame knot in
+    Euclidean three-space contains six cyclically ordered points whose
+    consecutive straight chords form an embedded trefoil of either handedness.
+    The knot is a continuous embedding, with tameness expressed by an ambient
+    homeomorphism to a finite embedded polygon. The development also derives
+    strict Fáry–Milnor total curvature in the polygonal-supremum formulation,
+    a nondegenerate segment in an explicitly defined second hull, and a plane
+    with six separated contacts and six distinct points on the knot.
+  authors:
+    - "Gabriel Aiden"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Gabriel Aiden"
+
+classification:
+  arxiv: ["math.GT"]
+  msc2020: ["57K10", "68V15"]
+
+sources:
+  - title: "The tame intrexagon theorem: ambient homeomorphisms and inscribed trefoils"
+    type: "original-proof"
+    relationship: "other"
+    location: "paper/Tame_Intrexagon.pdf; paper/Tame_Intrexagon.tex"
+    note: >-
+      Existing project manuscript carried over unchanged from the supplied
+      Lean 4.36 source release. The result is presented as this project's main
+      claim; a comprehensive literature search establishing novelty has not
+      been completed. The source is an unpublished project document, not an
+      independently reviewed publication.
+  - title: "On the Total Curvature of Knots"
+    authors: ["J. W. Milnor"]
+    type: "article"
+    id: "doi:10.2307/1969467"
+    location: "https://doi.org/10.2307/1969467"
+    relationship: "background"
+    note: >-
+      Annals of Mathematics 52 (1950), 248–257. Reference for the classical
+      total-curvature and six-intersection results. This development derives
+      its stated versions from the tame intrexagon theorem, without assuming
+      those classical conclusions. The submitted six-contact endpoint uses
+      separated arcs, not a literal component-cardinality statement.
+  - title: "The Second Hull of a Knotted Curve"
+    authors: ["J. Cantarella", "G. Kuperberg", "R. B. Kusner", "J. M. Sullivan"]
+    type: "article"
+    id: "arXiv:math/0204106"
+    location: "https://arxiv.org/abs/math/0204106"
+    relationship: "background"
+    note: >-
+      Reference for second-hull nonemptiness and its contact-count convention.
+      The code derives a segment result using the explicitly displayed
+      FourCuts predicate. No separate general equivalence with a component-
+      counting formulation is supplied.
+  - title: "Knot-complement argument in solved-problems, results/mo-202487/proof.lean"
+    authors: ["Tomás Correia"]
+    type: "formalization"
+    location: "https://github.com/Toolbloxindex/solved-problems"
+    relationship: "other"
+    license: "Apache-2.0"
+    note: >-
+      The inherited Complement.lean attributes its adapted argument to release
+      v0.0.202612030029 of this repository. That attribution and its Apache-2.0
+      notice are preserved. The historical upstream release identity has not
+      been independently authenticated during this packaging task. The full
+      adapted source is present in this package.
+
+related_formalizations:
+  - id: "Intrexagon_Classical_Corollaries_Lean436_v2.zip"
+    relationship: "builds-on"
+    note: >-
+      Supplied project release, identified by SHA-256
+      48837cab36254afe42ef7392c76e720a54d8168edafc0b66d88ebe9266854b93.
+      This is a local source-archive identifier, not a public persistent URL.
+      The substantive proof source is included here. The package adds a
+      standalone statement, adapters, module-format updates and documentation.
+
+status:
+  scope: >-
+    Eight compared declarations cover the tame intrexagon theorem, an expanded
+    six-vertex formulation, strict polygonal-supremum Fáry–Milnor curvature,
+    second-hull nonemptiness and a nondegenerate segment with explicit
+    excursions, and six separated plane contacts with six distinct spatial
+    points. Wild knots, the smooth curvature-integral equivalence, second-hull
+    interior, a general FourCuts/component-count equivalence, and transversality
+    are outside these claims. Additional inherited theorems are included as
+    source but are not additional advertised Comparator endpoints.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "OpenAI ChatGPT; complete historical model identifiers not recorded"
+        - "OpenAI Codex, GPT-6; submission-package preparation"
+      framework: "ChatGPT and Codex"
+      tool_setup: >-
+        Substantial AI assistance in mathematical development, Lean source,
+        proof adaptation, statement audits, documentation, compilation and
+        verification scripts. Lean tactics are recorded in the source.
+      cost:
+        wall_time: "Historical total not tracked"
+        spend_usd: "Not tracked"
+        hardware: "Historical hardware not fully recorded; package checks on Linux"
+      prompting_notes: >-
+        The user directed work toward the full tame theorem and requested
+        the classical corollaries and comparison of formal definitions.
+        This package was prepared at the user's request for Palomar submission.
+  spend_usd: "Not tracked"
+  notes: >-
+    Gabriel Aiden directed the project. AI assistance was substantial, not
+    limited to copyediting. The available record does not establish a complete
+    line-by-line human review or a complete model/contribution history.
+
+fidelity:
+  divergences: >-
+    The formal knot is a continuous period-one embedding, tame by ambient
+    equivalence to a finite embedded polygon. The theorem concerns chords of
+    that original embedding. Total curvature is an ENNReal supremum over
+    inscribed polygons; no smooth-integral identification is included.
+    Second hull is the explicit FourCuts definition allowing glancing contacts
+    to count twice; only nonemptiness and a nondegenerate segment are claimed.
+    Six plane contacts are recorded in separated cyclic arcs and by six
+    distinct points; no literal component-cardinality or transversality
+    endpoint is advertised. The PalomarTame adapter preserves the original
+    curve and embedding fields and adds no hypothesis.
+
+review:
+  status: "Machine-assisted self-assessment; no independent human referee report"
+  reviewers: []
+  notes: >-
+    Historical source and exported-proof audits are documented in the supplied
+    release and prior Comparator report. That Comparator run was export-only
+    with the sandbox disabled; it was not a protected source build. Current
+    package checks, including any unresolved limits, are recorded precisely
+    in VALIDATION.md. No Palomar registration, independent human peer review,
+    or comprehensive novelty determination is claimed.
+
+alignment:
+  namespace: "PalomarTame"
+  statements:
+    - source: "Main tame intrexagon theorem"
+      lean: "PalomarTame.tame_intrexagon_complete"
+      module: "Solution"
+      status: "proved"
+      note: "Adapter to Tame.tame_intrexagon_complete; expanded endpoint also compared."
+    - source: "Fáry–Milnor in the polygonal-supremum formulation"
+      lean: "PalomarTame.Curvature.fary_milnor"
+      module: "Solution"
+      status: "proved"
+      note: "Strict greater-than 4π, with infinite curvature permitted."
+    - source: "Second hull with the stated contact convention"
+      lean: "PalomarTame.ClassicalKnots.second_hull_segment"
+      module: "Solution"
+      status: "proved"
+      note: "Nonempty and excursion endpoints are also compared; no interior claim."
+    - source: "Milnor six-contact conclusion in separated-arc form"
+      lean: "PalomarTame.ClassicalKnots.milnor_six_intersections"
+      module: "Solution"
+      status: "adapted"
+      note: "Six distinct coplanar spatial points are also compared."
+
+acknowledgements: >-
+  Lean, Mathlib and their contributors; Tomás Correia for the attributed
+  knot-complement source; the mathematical sources listed above; and the
+  Comparator and Palomar maintainers. No endorsement by these people or
+  projects is implied.

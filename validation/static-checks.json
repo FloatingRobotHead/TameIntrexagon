@@ -1,0 +1,24 @@
+{
+  "static_checks": "PASS",
+  "lean_modules": 1195,
+  "max_source_lines": 4850,
+  "challenge_lines": 256,
+  "challenge_bytes": 10931,
+  "compared_theorems": [
+    "PalomarTame.tame_intrexagon_complete",
+    "PalomarTame.tame_intrexagon_six",
+    "PalomarTame.Curvature.fary_milnor",
+    "PalomarTame.ClassicalKnots.second_hull",
+    "PalomarTame.ClassicalKnots.second_hull_segment",
+    "PalomarTame.ClassicalKnots.second_hull_contacts",
+    "PalomarTame.ClassicalKnots.milnor_six_intersections",
+    "PalomarTame.ClassicalKnots.six_distinct_coplanar_points"
+  ],
+  "admissions": {
+    "Challenge.lean": 8
+  },
+  "solution_local_dependency_modules": 1183,
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "errors": [],
+  "limitation": "Static checks only; not the full Palomar intake validator or a proof check."
+}

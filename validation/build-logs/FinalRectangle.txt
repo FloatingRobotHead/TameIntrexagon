@@ -1,0 +1,7 @@
+FinalRectangle.lean:144:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+FinalRectangle.lean:180:4: warning: Unused tactic linter: `change D.d (q + xy (r • x)) = c + r • A x` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

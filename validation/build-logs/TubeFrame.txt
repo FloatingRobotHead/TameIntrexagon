@@ -1,0 +1,4 @@
+TubeFrame.lean:38:38: warning: `Submodule.closed_of_finiteDimensional` has been deprecated: Use `Submodule.isClosed_of_finiteDimensional` instead
+
+Hint: Replace the deprecated name:
+  Submodule.c̵i̲s̲C̲losed_of_finiteDimensional

@@ -1,0 +1,3 @@
+Tame/FiveContacts.lean:46:19: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,4 @@
+JoinedSkeleton.lean:38:18: warning: `Set.exists_mem_of_nonempty` has been deprecated: Use `Set.exists_mem_univ_of_nonempty` instead
+
+Hint: Replace the deprecated name:
+  exists_mem_u̲n̲i̲v̲_̲of_nonempty
